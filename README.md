@@ -52,5 +52,4 @@ A personal finance app for tracking income, expenses and accounts, on the web an
 ## Other work
 
 - [**Angular-Json-Editor**](https://github.com/Soliman-Shahin/Angular-Json-Editor): online JSON editor ([live](https://s-json-editor.vercel.app))
-- [**noderealtimechat**](https://github.com/Soliman-Shahin/noderealtimechat): realtime chat with Node.js
 - [**node-web-scraping**](https://github.com/Soliman-Shahin/node-web-scraping): web scraping with Node.js
